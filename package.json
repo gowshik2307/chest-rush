@@ -1,0 +1,13 @@
+{
+  "name": "chest-rush-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CHEST RUSH — 2.5D Multiplayer Arcade Board Game (MERN + R3F + Socket.IO)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test"
+  }
+}
